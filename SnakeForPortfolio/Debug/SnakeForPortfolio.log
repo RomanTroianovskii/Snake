@@ -1,0 +1,21 @@
+﻿  SnakeForPortfolio.c
+D:\SnakeForPortfolio\SnakeForPortfolio\Snake.h(27,23): warning C4018: <: несоответствие типов со знаком и без знака
+  (компиляция исходного файла "SnakeForPortfolio.c")
+  
+D:\SnakeForPortfolio\SnakeForPortfolio\Snake.h(35,26): warning C4018: <: несоответствие типов со знаком и без знака
+  (компиляция исходного файла "SnakeForPortfolio.c")
+  
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(62,72): warning C4047: функция: "UINT" отличается по уровням косвенного обращения от "void *"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(62,72): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 4
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(83,72): warning C4047: функция: "UINT" отличается по уровням косвенного обращения от "void *"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(83,72): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 4
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(104,72): warning C4047: функция: "UINT" отличается по уровням косвенного обращения от "void *"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(104,72): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 4
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(124,72): warning C4047: функция: "UINT" отличается по уровням косвенного обращения от "void *"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(124,72): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 4
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(181,35): warning C4113: "void (__cdecl *)()" отличается в списках параметров от "void *(__cdecl *)(void *)"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(181,35): warning C4047: функция: "void *(__cdecl *)(void *)" отличается по уровням косвенного обращения от "void (__cdecl *)()"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(181,35): warning C4022: pthread_create: несоответствие указателя для фактического параметра 3
+  SnakeForPortfolio.vcxproj -> D:\SnakeForPortfolio\Debug\SnakeForPortfolio.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.

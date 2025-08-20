@@ -1,0 +1,24 @@
+﻿  SnakeForPortfolio.c
+D:\SnakeForPortfolio\SnakeForPortfolio\Snake.h(91,32): warning C4267: функция: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "SnakeForPortfolio.c")
+  
+D:\SnakeForPortfolio\SnakeForPortfolio\Snake.h(91,51): warning C4267: функция: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "SnakeForPortfolio.c")
+  
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(80,34): warning C4267: функция: преобразование из "size_t" в "int"; возможна потеря данных
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(121,61): warning C4047: функция: "UINT" отличается по уровням косвенного обращения от "void *"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(121,61): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 4
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(136,58): warning C4047: функция: "UINT" отличается по уровням косвенного обращения от "void *"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(136,58): warning C4024: MessageBoxW: различные типы для формального и фактического параметров 4
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(229,11): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(252,35): warning C4113: "void (__cdecl *)()" отличается в списках параметров от "void *(__cdecl *)(void *)"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(252,35): warning C4047: функция: "void *(__cdecl *)(void *)" отличается по уровням косвенного обращения от "void (__cdecl *)()"
+D:\SnakeForPortfolio\SnakeForPortfolio\SnakeForPortfolio.c(252,35): warning C4022: pthread_create: несоответствие указателя для фактического параметра 3
+  Создание кода
+  6 of 13 functions (46.2%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  SnakeForPortfolio.vcxproj -> D:\SnakeForPortfolio\x64\Release\SnakeForPortfolio.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
